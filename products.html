@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Farm Fresh Groceries</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🌾 Farm Fresh</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link active">Products</a></li>
+                <li><a href="cart.html" class="nav-link">Cart <span class="cart-count">0</span></a></li>
+                <li><a href="checkout.html" class="nav-link">Checkout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Browse our selection of fresh farm produce</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <a href="#vegetables" class="filter-btn">Vegetables</a>
+                <a href="#fruits" class="filter-btn">Fruits</a>
+                <a href="#dairy" class="filter-btn">Dairy</a>
+                <a href="#eggs" class="filter-btn">Eggs</a>
+                <a href="#honey" class="filter-btn">Honey</a>
+                <a href="#herbs" class="filter-btn">Herbs</a>
+            </div>
+
+            <!-- Vegetables -->
+            <div id="vegetables" class="product-category">
+                <h2 class="category-title">🥕 Vegetables</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🥕</div>
+                        <h3>Organic Carrots</h3>
+                        <p class="product-description">Fresh, crisp carrots</p>
+                        <p class="product-price">$2.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="carrots">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🥬</div>
+                        <h3>Fresh Lettuce</h3>
+                        <p class="product-description">Crisp, leafy greens</p>
+                        <p class="product-price">$3.49 / head</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="lettuce">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🥔</div>
+                        <h3>Farm Potatoes</h3>
+                        <p class="product-description">Russet potatoes</p>
+                        <p class="product-price">$1.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="potatoes">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🍅</div>
+                        <h3>Heirloom Tomatoes</h3>
+                        <p class="product-description">Juicy, flavorful tomatoes</p>
+                        <p class="product-price">$4.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="tomatoes">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🥒</div>
+                        <h3>Fresh Cucumbers</h3>
+                        <p class="product-description">Crisp and refreshing</p>
+                        <p class="product-price">$2.49 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="cucumbers">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🫑</div>
+                        <h3>Bell Peppers</h3>
+                        <p class="product-description">Colorful and sweet</p>
+                        <p class="product-price">$3.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="peppers">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fruits -->
+            <div id="fruits" class="product-category">
+                <h2 class="category-title">🍎 Fruits</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🍎</div>
+                        <h3>Fresh Apples</h3>
+                        <p class="product-description">Crisp, sweet apples</p>
+                        <p class="product-price">$2.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="apples">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🍌</div>
+                        <h3>Organic Bananas</h3>
+                        <p class="product-description">Perfectly ripe bananas</p>
+                        <p class="product-price">$1.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="bananas">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🍓</div>
+                        <h3>Fresh Strawberries</h3>
+                        <p class="product-description">Sweet and juicy</p>
+                        <p class="product-price">$5.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="strawberries">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🍊</div>
+                        <h3>Oranges</h3>
+                        <p class="product-description">Citrusy and refreshing</p>
+                        <p class="product-price">$3.49 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="oranges">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🍇</div>
+                        <h3>Grapes</h3>
+                        <p class="product-description">Sweet seedless grapes</p>
+                        <p class="product-price">$4.49 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="grapes">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🫐</div>
+                        <h3>Blueberries</h3>
+                        <p class="product-description">Fresh organic blueberries</p>
+                        <p class="product-price">$6.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="blueberries">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dairy -->
+            <div id="dairy" class="product-category">
+                <h2 class="category-title">🥛 Dairy</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🥛</div>
+                        <h3>Fresh Whole Milk</h3>
+                        <p class="product-description">Farm-fresh whole milk</p>
+                        <p class="product-price">$4.99 / gallon</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="milk">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧀</div>
+                        <h3>Farmhouse Cheese</h3>
+                        <p class="product-description">Artisan cheese</p>
+                        <p class="product-price">$8.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="cheese">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🧈</div>
+                        <h3>Farm Butter</h3>
+                        <p class="product-description">Fresh creamy butter</p>
+                        <p class="product-price">$5.99 / lb</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="butter">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eggs -->
+            <div id="eggs" class="product-category">
+                <h2 class="category-title">🥚 Eggs</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🥚</div>
+                        <h3>Free-Range Eggs</h3>
+                        <p class="product-description">Fresh from happy hens</p>
+                        <p class="product-price">$4.99 / dozen</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="eggs">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Honey -->
+            <div id="honey" class="product-category">
+                <h2 class="category-title">🍯 Honey</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🍯</div>
+                        <h3>Wildflower Honey</h3>
+                        <p class="product-description">Pure, raw honey</p>
+                        <p class="product-price">$12.99 / jar</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="honey">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Herbs -->
+            <div id="herbs" class="product-category">
+                <h2 class="category-title">🌿 Herbs</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🌿</div>
+                        <h3>Fresh Basil</h3>
+                        <p class="product-description">Aromatic basil leaves</p>
+                        <p class="product-price">$2.99 / bunch</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="basil">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🌿</div>
+                        <h3>Fresh Cilantro</h3>
+                        <p class="product-description">Fresh cilantro</p>
+                        <p class="product-price">$2.49 / bunch</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="cilantro">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">🌿</div>
+                        <h3>Fresh Parsley</h3>
+                        <p class="product-description">Curly parsley</p>
+                        <p class="product-price">$2.49 / bunch</p>
+                        <form action="cart.html" method="get">
+                            <input type="hidden" name="product" value="parsley">
+                            <input type="number" name="quantity" value="1" min="1" class="quantity-input">
+                            <button type="submit" class="btn btn-add">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Farm Fresh</h3>
+                    <p>Bringing fresh, local produce directly to your doorstep</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="checkout.html">Checkout</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 info@farmfresh.com</p>
+                    <p>📞 (555) 123-4567</p>
+                    <p>📍 123 Farm Road, Countryside</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Farm Fresh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+
